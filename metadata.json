@@ -1,0 +1,6 @@
+{
+  "name": "GlowUp",
+  "description": "Premium Home Salon & Grooming Service platform.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
